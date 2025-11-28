@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+    background: #f4f4f4;
+}
+
+header {
+    background: #2b3a55;
+    color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: #ffd700;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #2b3a55;
+}
+
+figure {
+    border: 1px solid #aaa;
+    padding: 10px;
+    width: fit-content;
+    background: #fff;
+}
+
+figcaption {
+    font-style: italic;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.bg-image {
+    width: 350px;
+    height: 200px;
+    padding: 10px;
+    color: white;
+    display: flex;
+    align-items: end;
+    background-image: url("images/owl-picture-wild-life-free-photo.jpg");
+    background-size: cover;
+    background-position: center;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: #eee;
+    text-align: center;
+}

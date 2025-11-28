@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Практична 7 — Заголовки та робота з текстом</title>
+    <link rel="stylesheet" href="stule.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="top">Заголовки. Робота з великими обсягами тексту</h1>
+        <nav>
+            <a href="#section1">Перша секція</a> |
+            <a href="#section2">Друга секція</a> |
+            <a href="#images">Зображення</a> |
+            <a href="page2.html">Інший документ</a>
+        </nav>
+    </header>
+
+    <section id="section1">
+        <h2>1. Форматування тексту</h2>
+        <p>
+            Це приклад <b>жирного тексту</b>, <i>курсиву</i>, 
+            <u>підкреслення</u> та <mark>виділення кольором</mark>.
+        </p>
+
+        <p>
+            Також можна використовувати цитати:
+        </p>
+        <blockquote>
+            “Текстовий контент відіграє важливу роль у структурі вебсторінки.”
+        </blockquote>
+
+        <p>
+            Довгий текст для демонстрації розмітки. Lorem ipsum dolor sit amet, consectetur 
+            adipiscing elit. Vivamus sed arcu vitae augue dictum pulvinar. Integer vel posuere urna.
+        </p>
+    </section>
+
+    <section id="section2">
+        <h2>2. Різні рівні заголовків</h2>
+
+        <h3>2.1 Підрозділ</h3>
+        <p>Тут знаходиться текст під заголовком третього рівня.</p>
+
+        <h4>2.1.1 Підпункт</h4>
+        <p>Приклад тексту під заголовком четвертого рівня.</p>
+
+        <h5>2.1.1.1 Заголовок п'ятого рівня</h5>
+        <p>Рівень h5 використовується рідше, але також підтримується.</p>
+    </section>
+
+    <section id="images">
+        <h2>3. Зображення різними способами</h2>
+
+        <h3>3.1 Звичайне зображення</h3>
+        <img src="images/owl-picture-wild-life-free-photo.jpg" alt="Сова" width="350">
+
+        <h3>3.2 Зображення у фігурі з підписом</h3>
+        <figure>
+            <img src="images/owl-picture-wild-life-free-photo.jpg" alt="Сова у лісі" width="350">
+            <figcaption>Рис. 1 — Зображення сови, вставлене через тег &lt;figure&gt;</figcaption>
+        </figure>
+
+        <h3>3.3 Зображення як фон</h3>
+        <div class="bg-image">
+            Приклад блоку з фоновим зображенням.
+        </div>
+    </section>
+
+    <footer>
+        <p><a href="#top">⬆ Повернутися нагору</a></p>
+        <p>Автор: Ваше ім’я</p>
+    </footer>
+
+</body>
+</html>
